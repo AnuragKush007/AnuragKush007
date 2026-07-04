@@ -112,4 +112,4 @@ I maintain a dedicated repository containing my professional certifications and 
 
 ---
 
-### Open to Data Analyst opportunities and opportunities to apply analytics skills to real-world business problems.
+### Open to Data Analyst opportunities where I can apply analytical skills to solve real-world business problems and communicate actionable insights.
